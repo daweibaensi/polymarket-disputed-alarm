@@ -2,7 +2,7 @@
 
 一个实时监控 Polymarket 上正在 **Dispute（争议）** 的市场工具，带 **Telegram 实时提醒** 和美观 Web 看板。
 
-![示例](https://via.placeholder.com/800x400?text=Polymarket+Dispute+Dashboard)
+![alt text](image.png)
 
 ## ✨ 功能特点
 
